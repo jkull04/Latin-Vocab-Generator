@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "latin-vocab-gen"
+version = "0.1.0"
+description = "A tool for generating Latin vocabulary lists from ancient poems using various online sources."
+readme = "README.md"
+authors = [{ name = "Scholarly Developer", email = "developer@example.com" }]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Education",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.25.0",
+    "beautifulsoup4>=4.9.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/developer/latin-vocab-gen"
+"Bug Tracker" = "https://github.com/developer/latin-vocab-gen/issues"
+
+[project.scripts]
+latin-vocab-wiktionary = "latin_vocab.wiktionary:main"
+latin-vocab-whitaker = "latin_vocab.whitaker:main"
